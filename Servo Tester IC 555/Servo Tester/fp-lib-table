@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "pot-50k-PTV09A-4025F-B503")(type "KiCad")(uri "${KIPRJMOD}/pot-50k-PTV09A-4025F-B503.pretty")(options "")(descr ""))
+)
